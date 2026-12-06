@@ -14,7 +14,7 @@ https://sigmastorm.netlify.app/
 ## How to Use
 1. Clone or download this repository:  
    ```bash
-   git clone https://github.com/Muhammad-Ali-16/Abacus-AI.git
+   git clone https://github.com/maliraza1406/Abacus-AI.git
    ```  
 2. Install dependencies (Node.js packages):  
    ```bash
@@ -33,4 +33,4 @@ https://sigmastorm.netlify.app/
 - `style.css` — styling for app  
 
 ## Author
-Muhammad Ali — [GitHub Profile](https://github.com/Muhammad-Ali-16)
+Muhammad Ali — [GitHub Profile](https://github.com/maliraza1406)
